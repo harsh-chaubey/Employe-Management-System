@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: employee-management-system
+    runtime: java
+    buildCommand: mvn clean install -DskipTests
+    startCommand: java -jar target/employee-management-system-1.0.0.jar
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false
